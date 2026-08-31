@@ -123,6 +123,11 @@ cover-resize 到 528×792 → 6 色 Floyd–Steinberg 抖动 → 方向变换（
 
 ## 三、Waveshare ESP32-S3-PhotoPainter（目标硬件）
 
+> **⚠️ 本节仅为 wiki 抄录，已作废。** 手上实物的实测规格（芯片 revision / PSRAM / Flash /
+> 分区表 / 完整引脚表 / 控制器判据 / 按键语义）见 **[hardware-measured.md](hardware-measured.md)**。
+> 实测纠正了本节两处：开发方式**不止** ESP-IDF（官方提供 `05_ArduinoExample`），且板上还有
+> wiki 完全未列的 **AXP2101 PMU + 8MB 嵌入式 PSRAM + 16MB Flash**。
+
 - Wiki：<https://www.waveshare.com/wiki/ESP32-S3-PhotoPainter>
 
 | 项目 | 规格 |
